@@ -31,11 +31,11 @@ After you enable cookies, you should be able to Login and Logout using Apollo Se
 
 ![brave_1K6bHkduHi](https://user-images.githubusercontent.com/59534570/195165459-e93c98d6-9efe-4927-89de-664b1659766c.gif)
 
-The name of the cookie that is saved in the browser by our backend is `obfc`. Apollo Server saves a lot of different cookies in the browser for it to function properly. Therefore to filer out our cookie we need to put `obfc` in the search field.
+The name of the cookie that is saved in the browser by our backend is `obfc`. Apollo Server saves a lot of different cookies in the browser for it to function properly. Therefore to filer out our cookie, we need to put `obfc` in the search field.
 
 ## Why cannot I access the `req` object in my newly written Queries or Mutations?
 
-If the `req` object is not accessible, then I could be because `req` is not destructured from the parameteres of the query or mutation function. I should look like the following:
+If the `req` object is not accessible, then it could be because `req` is not destructured from the parameters of the query or mutation function. It should look like the following:
 
 ```js
     myQueryOrMutationFunction: async (_, { myFunctionInput }, { req }) => {
